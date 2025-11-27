@@ -1,6 +1,6 @@
 # Projet Pipeline de donnees ETL
 
-![architecture etl](img/etl_diagram_screemshot.png)
+![architecture etl](img/new_etl_diagram_screemshot.png)
 
 ## Contexte & Objectif
 
